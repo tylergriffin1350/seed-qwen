@@ -1,0 +1,37 @@
+{
+  "name": "seed-qwen-framework",
+  "version": "1.0.0",
+  "description": "Typed project incubator for Qwen CLI - guided ideation through graduation into buildable projects",
+  "bin": {
+    "seed-qwen": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "tasks",
+    "data",
+    "templates",
+    "checklists"
+  ],
+  "keywords": [
+    "qwen",
+    "qwen-cli",
+    "ai",
+    "planning",
+    "project-incubator",
+    "seed",
+    "ideation"
+  ],
+  "author": "tyler1350",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tyler1350/seed-qwen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tyler1350/seed-qwen/issues"
+  },
+  "homepage": "https://github.com/tyler1350/seed-qwen#readme",
+  "engines": {
+    "node": ">=16.7.0"
+  }
+}
